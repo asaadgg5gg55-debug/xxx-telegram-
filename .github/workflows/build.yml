@@ -13,7 +13,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir proj
-          unzip -q TelegramTV.zip -d proj
+          unzip -q TelegramTV-IPTV_2.zip -d proj
           ls -la proj
 
       - uses: actions/setup-java@v4
